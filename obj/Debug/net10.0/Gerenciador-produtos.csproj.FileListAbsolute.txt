@@ -1,0 +1,15 @@
+C:\Users\DELL\OneDrive\Área de Trabalho\Gerenciar-Produtos\bin\Debug\net10.0\Gerenciador-produtos.exe
+C:\Users\DELL\OneDrive\Área de Trabalho\Gerenciar-Produtos\bin\Debug\net10.0\Gerenciador-produtos.deps.json
+C:\Users\DELL\OneDrive\Área de Trabalho\Gerenciar-Produtos\bin\Debug\net10.0\Gerenciador-produtos.runtimeconfig.json
+C:\Users\DELL\OneDrive\Área de Trabalho\Gerenciar-Produtos\bin\Debug\net10.0\Gerenciador-produtos.dll
+C:\Users\DELL\OneDrive\Área de Trabalho\Gerenciar-Produtos\bin\Debug\net10.0\Gerenciador-produtos.pdb
+C:\Users\DELL\OneDrive\Área de Trabalho\Gerenciar-Produtos\obj\Debug\net10.0\Gerenciador-produtos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\OneDrive\Área de Trabalho\Gerenciar-Produtos\obj\Debug\net10.0\Gerenciador-produtos.AssemblyInfoInputs.cache
+C:\Users\DELL\OneDrive\Área de Trabalho\Gerenciar-Produtos\obj\Debug\net10.0\Gerenciador-produtos.AssemblyInfo.cs
+C:\Users\DELL\OneDrive\Área de Trabalho\Gerenciar-Produtos\obj\Debug\net10.0\Gerenciador-produtos.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Área de Trabalho\Gerenciar-Produtos\obj\Debug\net10.0\Gerenciador-produtos.sourcelink.json
+C:\Users\DELL\OneDrive\Área de Trabalho\Gerenciar-Produtos\obj\Debug\net10.0\Gerenciador-produtos.dll
+C:\Users\DELL\OneDrive\Área de Trabalho\Gerenciar-Produtos\obj\Debug\net10.0\refint\Gerenciador-produtos.dll
+C:\Users\DELL\OneDrive\Área de Trabalho\Gerenciar-Produtos\obj\Debug\net10.0\Gerenciador-produtos.pdb
+C:\Users\DELL\OneDrive\Área de Trabalho\Gerenciar-Produtos\obj\Debug\net10.0\Gerenciador-produtos.genruntimeconfig.cache
+C:\Users\DELL\OneDrive\Área de Trabalho\Gerenciar-Produtos\obj\Debug\net10.0\ref\Gerenciador-produtos.dll

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\DELL\\OneDrive\\Área de Trabalho\\Gerenciar-Produtos\\Gerenciador-produtos\\Gerenciador-produtos.csproj": {}
+    "C:\\Users\\DELL\\OneDrive\\Área de Trabalho\\Gerenciar-Produtos\\Gerenciador-produtos.csproj": {}
   },
   "projects": {
-    "C:\\Users\\DELL\\OneDrive\\Área de Trabalho\\Gerenciar-Produtos\\Gerenciador-produtos\\Gerenciador-produtos.csproj": {
+    "C:\\Users\\DELL\\OneDrive\\Área de Trabalho\\Gerenciar-Produtos\\Gerenciador-produtos.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\DELL\\OneDrive\\Área de Trabalho\\Gerenciar-Produtos\\Gerenciador-produtos\\Gerenciador-produtos.csproj",
+        "projectUniqueName": "C:\\Users\\DELL\\OneDrive\\Área de Trabalho\\Gerenciar-Produtos\\Gerenciador-produtos.csproj",
         "projectName": "Gerenciador-produtos",
-        "projectPath": "C:\\Users\\DELL\\OneDrive\\Área de Trabalho\\Gerenciar-Produtos\\Gerenciador-produtos\\Gerenciador-produtos.csproj",
+        "projectPath": "C:\\Users\\DELL\\OneDrive\\Área de Trabalho\\Gerenciar-Produtos\\Gerenciador-produtos.csproj",
         "packagesPath": "C:\\Users\\DELL\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\DELL\\OneDrive\\Área de Trabalho\\Gerenciar-Produtos\\Gerenciador-produtos\\obj\\",
+        "outputPath": "C:\\Users\\DELL\\OneDrive\\Área de Trabalho\\Gerenciar-Produtos\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\DELL\\AppData\\Roaming\\NuGet\\NuGet.Config"
