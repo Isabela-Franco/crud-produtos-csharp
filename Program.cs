@@ -6,50 +6,71 @@ lista.Add("Maça");
 
 Console.WriteLine(lista.Count);
 
-while (true)
+void adicionarItem(string item)
 {
-Console.WriteLine("1 - Adicionar item");
-Console.WriteLine("2 - Remover item");
-Console.WriteLine("3 - Exibir lista");
-Console.WriteLine("4 - Sair");
-Console.WriteLine("Escolha uma das opções: ");
-
-    switch (Console.ReadLine())
-{
-    case "1":
-        Console.WriteLine("Quantos itens deseja adicionar? ");
-        for (int i = 0; i < int.Parse(Console.ReadLine()!); i++)
-        {
-            Console.WriteLine($"Digite o item {i + 1}: ");
-            lista.Add(Console.ReadLine()!);
-        }
-        Console.WriteLine("Item adicionado com sucesso!");
-        break;
-
-    case "2":
-        Console.WriteLine("Digite o item a ser removido: ");
-        if (lista.Remove(Console.ReadLine()!))
-        {
-            Console.WriteLine("Item removido com sucesso!");
-        }
-        else
-        {
-            Console.WriteLine("Item não encontrado na lista.");
-        }
-        break;
-
-    case "3":
-        Console.WriteLine("Itens da lista: " + string.Join(", ", lista));
-        break;
-
-    case "4":
-        Console.WriteLine("Saindo...");
-        break;
+    lista.Add(item);
 }
 
-if (Console.ReadLine() == "4")
+void removerItem(string item)
 {
-    break;
+    if (lista.Remove(item))
+    {
+        Console.WriteLine("Item removido com sucesso!");
+    }
+    else
+    {
+        Console.WriteLine("Item não encontrado na lista.");
+    }
+}
+
+void mostraLista()
+{
+    Console.WriteLine("Itens da lista: " + string.Join(", ", lista));
+}
+
+void menu()
+{
+    Console.WriteLine(" ");
+    Console.WriteLine("1 - Adicionar item");
+    Console.WriteLine("2 - Remover item");
+    Console.WriteLine("3 - Exibir lista");
+    Console.WriteLine("0 - Sair");
+    Console.WriteLine("");
+}
+int opcao = -1;
+
+while (opcao != 0)
+{
+    menu();
+    Console.WriteLine("Escolha uma das opções: ");
+    opcao = int.Parse(Console.ReadLine()!);
+
+    switch (opcao)
+{
+    case 1:
+        Console.WriteLine("Quantos itens deseja adicionar? ");
+        int quantidade = int.Parse(Console.ReadLine()!);
+        for (int i = 0; i < quantidade; i++)
+        {
+            Console.WriteLine($"Digite o item {i + 1}: ");
+            adicionarItem(Console.ReadLine()!);
+        }
+        Console.WriteLine("Itens adicionados com sucesso!");
+        break;
+
+    case 2:
+        Console.WriteLine("Digite o item a ser removido: ");
+        removerItem(Console.ReadLine()!);
+        break;
+
+    case 3:
+        mostraLista();
+        break;
+
+    case 0:
+        Console.WriteLine("Saindo...");
+        break;
+        
 }
 
 
