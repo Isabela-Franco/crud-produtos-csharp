@@ -1,8 +1,7 @@
-﻿List<string> lista = new List<string>{};
+﻿
 
 
-lista.Add("Banana");
-lista.Add("Maça");
+List<string> lista = JsonService.Carregar();
 
 Console.WriteLine(lista.Count);
 
@@ -56,11 +55,13 @@ while (opcao != 0)
             adicionarItem(Console.ReadLine()!);
         }
         Console.WriteLine("Itens adicionados com sucesso!");
+        JsonService.Salvar(lista);
         break;
 
     case 2:
         Console.WriteLine("Digite o item a ser removido: ");
         removerItem(Console.ReadLine()!);
+        JsonService.Salvar(lista);
         break;
 
     case 3:
@@ -72,6 +73,9 @@ while (opcao != 0)
         break;
         
 }
+
+lista = JsonService.Carregar();
+JsonService.Salvar(lista);
 
 
 }
