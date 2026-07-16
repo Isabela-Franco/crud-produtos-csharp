@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Gerenciador-produtos")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+089a0c7d68a4798e6c1ec5e6d92dc954f10fb84a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+45e3f336213276625ff736b841cc3b94602d9ec8")]
 [assembly: System.Reflection.AssemblyProductAttribute("Gerenciador-produtos")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Gerenciador-produtos")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
