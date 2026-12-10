@@ -1,4 +1,4 @@
-﻿List<string> lista = JsonService.Carregar();
+List<string> lista = JsonService.Carregar();
 
 Console.WriteLine(lista.Count);
 
@@ -29,12 +29,23 @@ while (opcao != 0)
         string item = Console.ReadLine()!;
         ProdutoService.Remover(lista, item);
         JsonService.Salvar(lista);
-
-        JsonService.Salvar(lista);
         break;
 
     case 3:
         ProdutoService.MostrarLista(lista);
+        break;
+
+    case 4:
+        for (int i = 0; i < lista.Count; i++)
+        {
+            Console.WriteLine($"{i} - {lista[i]}");
+        }
+        Console.WriteLine("Digite o índice do item a ser alterado: ");
+        int indice = int.Parse(Console.ReadLine()!);
+        Console.WriteLine("Digite o novo valor do item: ");
+        string novoItem = Console.ReadLine()!;
+        ProdutoService.Alterar(lista, indice, novoItem);
+        JsonService.Salvar(lista);
         break;
 
     case 0:
